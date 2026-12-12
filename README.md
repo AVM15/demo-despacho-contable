@@ -21,6 +21,7 @@ An accountant with dozens of clients has to chase documents, deadlines and bank 
 |---|---|
 | ![Obligations calendar](docs/02-obligations-calendar.png) | ![CFDI and expense proposals](docs/03-cfdi-expense-proposals.png) |
 | ![Reconciliation proposal](docs/04-bank-reconciliation-proposal.png) | ![Matched movements](docs/05-bank-reconciliation-matched.png) |
+| ![Task inbox](docs/06-task-inbox.png) | |
 
 ## Built-in quality
 - 2FA login, data isolation per firm (PostgreSQL Row Level Security), audit log
